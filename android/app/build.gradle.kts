@@ -14,6 +14,15 @@ android {
         versionName = "0.1.0-alpha"
         buildConfigField("String", "BASE_URL", "\"https://chat.example.com\"")
     }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
     buildFeatures { compose = true; buildConfig = true }
 }
 dependencies {
