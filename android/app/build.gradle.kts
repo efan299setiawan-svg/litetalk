@@ -12,7 +12,7 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "0.1.0-alpha"
-        buildConfigField("String", "BASE_URL", "\"https://chat.example.com\"")
+        buildConfigField("String", "BASE_URL", "\"https://capabilities-provides-cfr-admission.trycloudflare.com\"")
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
